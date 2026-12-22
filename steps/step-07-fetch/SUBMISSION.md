@@ -4,7 +4,7 @@
 > Без отчёта шаг не принимается.
 
 - **Ссылка на Pages:** https://твой-логин.github.io/kitis-de/steps/step-NN-.../
-- **Ссылка на папку шага в репозитории:** https://github.com/...
+- **Ссылка на папку шага в репозитории:** [https://github.com/...](https://github.com/dmiitev/kitis-de-isr-mainn/tree/main/steps/step-07-fetch)
 - **Автопроверка:** 7/7
 ## Что сделано
 
