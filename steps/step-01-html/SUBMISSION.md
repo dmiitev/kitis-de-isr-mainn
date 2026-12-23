@@ -4,7 +4,7 @@
 > Без отчёта шаг не принимается.
 
 - **Ссылка на Pages:**(https://dmiitev.github.io/kitis-de-isr-mainn/steps/step-01-html/index.html)
-- **Ссылка на папку шага в репозитории:** [https://github.com/...](https://github.com/dmiitev/kitis-de-isr-mainn/tree/main/steps/step-01-html)
+- **Ссылка на папку шага в репозитории:** (https://github.com/dmiitev/kitis-de-isr-mainn/tree/main/steps/step-01-html)
 - **Автопроверка:** 13 / 13 (прогнал check.html, число честное)
 
 ## Что сделано
