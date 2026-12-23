@@ -3,8 +3,8 @@
 > Скопируй этот файл в папку своего шага (`steps/step-NN-.../SUBMISSION.md`) и заполни.
 > Без отчёта шаг не принимается.
 
-- **Ссылка на Pages:** https://твой-логин.github.io/kitis-de/steps/step-NN-.../
-- **Ссылка на папку шага в репозитории:** [https://github.com/...](https://github.com/dmiitev/kitis-de-isr-mainn/tree/main/steps/step-02-css)
+- **Ссылка на Pages:** (https://dmiitev.github.io/kitis-de-isr-mainn/steps/step-02-css/index.html)
+- **Ссылка на папку шага в репозитории:**(https://github.com/dmiitev/kitis-de-isr-mainn/tree/main/steps/step-02-css)
 - **Автопроверка:** 10/10
 
 ## Что сделано
